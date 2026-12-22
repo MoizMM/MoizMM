@@ -1,6 +1,6 @@
-# About Me:
-🔭 I’m currently working on Cloud Architecture, AI Agents/Automations, SQL Database optimization, Data Warehousing, and end-to-end ETL pipelines and Power BI dashboards.<br><br>👯 I’m looking to collaborate on meaningful Data Engineering and AI projects where I can implement scalable cloud solutions.<br><br>🤝 I’m looking for help with mastering advanced CI/CD for data pipelines and optimizing cloud costs.<br><br>🌱 I’m currently learning PySpark and distributed computing technologies to handle Big Data at scale.<br><br>💬 Ask me about Data Modeling (Star/Snowflake schema), Dimensional Modeling, Data Mapping, and building high-impact dashboards.
 
+# About Me:
+🔭 I build AI agents, workflow automations, ETL pipelines and Power BI dashboards.<br><br>👯 Got a data or AI project that needs a second pair of hands? Let’s talk.<br><br>🤝 Right now I’m digging into CI/CD for data pipelines and ways to keep cloud bills low.<br><br>🌱 Next on my list: PySpark and distributed computing.<br><br>💬 Ask me why your dashboard is slow, or how to model the data behind it.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/moiz-mirza-4augcs/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:moiz.mirzaa@gmail.com) 
